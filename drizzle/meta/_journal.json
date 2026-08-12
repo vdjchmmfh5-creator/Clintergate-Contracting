@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773564450797,
+      "tag": "0000_cuddly_deathstrike",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773564511695,
+      "tag": "0001_skinny_chronomancer",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775591684781,
+      "tag": "0002_bizarre_jack_flag",
+      "breakpoints": true
+    }
+  ]
+}

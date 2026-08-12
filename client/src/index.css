@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme inline {
+  --color-border: hsl(40 15% 85%);
+  --color-input: hsl(40 15% 85%);
+  --color-ring: hsl(45 10% 20%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(0 0% 15%);
+  --color-card: hsl(0 0% 98%);
+  --color-card-foreground: hsl(0 0% 15%);
+  --color-popover: hsl(40 20% 98%);
+  --color-popover-foreground: hsl(0 0% 15%);
+  --color-primary: hsl(45 10% 20%);
+  --color-primary-foreground: hsl(40 20% 96%);
+  --color-secondary: hsl(40 15% 90%);
+  --color-secondary-foreground: hsl(0 0% 15%);
+  --color-muted: hsl(40 10% 92%);
+  --color-muted-foreground: hsl(0 0% 40%);
+  --color-accent: hsl(85 30% 35%);
+  --color-accent-foreground: hsl(40 20% 96%);
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(210 40% 98%);
+  --color-sidebar: hsl(0 0% 98%);
+  --color-sidebar-foreground: hsl(240 5.3% 26.1%);
+  --color-sidebar-primary: hsl(240 5.9% 10%);
+  --color-sidebar-primary-foreground: hsl(0 0% 98%);
+  --color-sidebar-accent: hsl(240 4.8% 95.9%);
+  --color-sidebar-accent-foreground: hsl(240 5.9% 10%);
+  --color-sidebar-border: hsl(220 13% 91%);
+  --color-sidebar-ring: hsl(217.2 91.2% 59.8%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
